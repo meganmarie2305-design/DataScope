@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataScope | Data Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!--Semantic header & navigation shared across all three pages-->
+    <header>
+        <p class="logo">DataScope</p>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="explorer.html">Data Explorer</a>
+            <a href="about.html">About the Data</a>
+        </nav>
+    </header>
+    <!--Data Explorer main content & heading hierarchy-->
+    <main>
+        <h1>Data Explorer</h1>
+        <p>Explore and compare website traffic statistics.</p>
+        <!--Interactive form for filtering website traffic by device-->
+        <section class="filter-section">
+            <h2>Filter Traffic Data</h2>
+            <form id="device-filter">
+                <label for="device">Select device:</label>
+                <select name="device" id="device">
+                    <option value="all">All devices</option>
+                    <option value="desktop">Desktop</option>
+                    <option value="mobile"> Mobile</option>
+                    <option value="tablet">Tablet</option>
+                </select>
+                <button type="submit">Apply</button>
+            </form>
+        </section>
+        <!--Traffic statistics table with accessible column headings-->
+        <section class="table-section">
+            <h2>Traffic Statistics</h2>
+            <table id="traffic-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Device</th>
+                        <th scope="col">Visitors</th>
+                        <th scope="col">Page Views</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-device="desktop">
+                        <td>Desktop</td>
+                        <td>4,000</td> 
+                        <td>10,000</td>
+                    </tr>
+                    <tr data-device="mobile">
+                        <td>Mobile</td>
+                        <td>7,500</td>
+                        <td>16,500</td>
+                    </tr>
+                    <tr data-device="tablet">
+                        <td>Tablet</td>
+                        <td>1,000</td>
+                        <td>2,250</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <!--Semantic footer shared across all three pages-->
+    <footer>
+        <p>DataScope | Sample Website Traffic Data</p>
+    </footer>
+</body>
+</html>

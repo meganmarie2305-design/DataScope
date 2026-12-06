@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataScope | About the Data</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!--Semantic header & navigation shared across all three pages-->
+    <header>
+        <p class="logo">DataScope</p>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="explorer.html">Data Explorer</a>
+            <a href="about.html">About the Data</a>
+        </nav>
+    </header>
+    <!--About the Data main content & heading hierarchy-->
+    <main>
+        <h1>About the Data</h1>
+        <p>Learn more about our dataset and website analytics.</p>
+        <!--Two column CSS Grid layout for information & media-->
+        <div class="about-grid">
+            <section>
+                <h2>Our Dataset</h2>
+                <p>This website uses fictional data to demonstrate how website analytics can be organized and understood. The dataset includes website visitors, page views, and device usage.</p>
+            </section>
+            <div>
+                <img src="images/analytics.png" alt="Illustration of website analytics and traffic statistics">
+            </div>
+            <section>
+                <h2>Understanding the Metrics</h2>
+                <ul>
+                    <li><strong>Visitors:</strong> The number of people who visit a website.</li>
+                    <li><strong>Page Views:</strong> The total number of pages viewed by the visitors.</li>
+                    <li><strong>Device Usage:</strong> The types of devices visitors use to access a website.</li>
+                </ul>
+            </section>
+             <!--Embedded educational video about website analytics-->
+                <div class="video-container">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/PnVZ7_OA7Qo?si=Mx1c5iYZsmUlTF9r" title="Introduction to Web Analytics by Bluehost" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+         </div>
+    </main>
+    <!--Semantic footer shared across all three pages-->
+    <footer>
+        <p>DataScope | Sample Website Traffic Data</p>
+    </footer>
+</body>
+</html>
